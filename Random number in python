@@ -1,0 +1,15 @@
+import random
+try:
+    while True:
+        x = input("Guess a number (type exit to end): ")
+        y = random.randint(1,100)
+
+        if(x=='exit'):
+            break
+        elif(int(x)==y):
+            print("Congratulations, You Won!!")
+        else:
+            print("Sorry, You Lose!!")
+            print(f"The number was {y}")
+except:
+    print("Enter a valid entry!!")
